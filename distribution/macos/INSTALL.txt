@@ -1,0 +1,14 @@
+Transcribe Media
+
+1. Drag "Transcribe Media.app" into Applications.
+2. Open the app.
+3. Drop one or more audio/video files.
+4. Click "실행".
+5. The packaged runtime automatically uses the bundled fastest path and runs up to 2 files in parallel.
+
+This packaged build bundles:
+- whisper.cpp
+- ffmpeg / ffprobe
+- Whisper Large V3 Turbo model
+
+No separate Python, Homebrew, or model installation is required for the packaged app.
